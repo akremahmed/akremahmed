@@ -33,7 +33,7 @@ Git and GitHub workflows, JavaScript, REST APIs, n8n, Model Context Protocol (MC
 
 | Project | Status | Description |
 | --- | --- | --- |
-| FocusCrew | University team project | A working Android application built in Android Studio |
+| FocusCrew | Team project | An Android prototype for group study sessions, built by a team of three. I was product owner and release manager, covering requirements, backlog, testing and documentation. |
 | ERP business simulation | University coursework | Sales orders, purchasing, inventory, invoicing and financial reporting in SAP |
 | AI Marketplace Assistant | Planned | A tool to help sellers draft listings, track inventory and calculate profit |
 
