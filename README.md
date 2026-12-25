@@ -1,53 +1,62 @@
 # Akrem Ahmed
 
-Business and IT student at Bishop's University, learning to build practical AI and automation tools for everyday business problems.
+**Business & IT student | AI automation · Business analytics · IT systems**
 
-## About me
+I build practical projects to learn how technology can improve business workflows, data quality and decision-making. I study Business Administration in Information Technology (BAIT) at Bishop's University and expect to graduate in summer 2027.
 
-I study Business Administration in Information Technology (BAIT) and expect to graduate in summer 2027. Before and alongside my studies I have worked in telecommunications sales and support, device repair, and logistics. That work showed me how much time businesses lose to repetitive tasks and scattered data, and those are the problems I want to work on.
+## Featured projects
 
-I am at the beginning of my practical software development path. This profile will grow as I finish real projects.
+### [Weekly Sales Report Automation](https://github.com/akremahmed/weekly-sales-report)
 
-## Current focus
+**Python · Excel · openpyxl · Automated testing**
 
-- Building small Python tools that solve a specific business problem
-- Automating workflows that are usually done by hand
-- Turning raw business data into clear reports and dashboards
+A reporting tool that validates messy sales records, flags questionable entries for review and generates an Excel dashboard with weekly revenue and product performance.
+
+- Processes and standardizes spreadsheet data instead of relying on manual cleanup.
+- Separates accepted and rejected records for traceability.
+- Produces a dashboard, summaries and audit-friendly review sheets.
+- Includes automated tests and a reproducible example using fictional sales data.
+
+[View project, dashboard and documentation](https://github.com/akremahmed/weekly-sales-report)
+
+### FocusCrew | Academic team project
+
+Android study-group application with timed study sessions, group communication and collaborative features. I served as product owner and release manager, contributing to requirements, backlog management, testing and documentation.
+
+*Team repository is private.*
+
+### ERP Business Simulation | Academic project
+
+Hands-on SAP ERP simulation covering sales orders, purchasing, inventory, customer and vendor records, invoicing and financial reporting.
 
 ## Technical background
 
-**Foundations, from coursework and work experience**
-
-| Area | Tools and topics |
+| Area | Tools and foundations |
 | --- | --- |
-| Programming and databases | Python, C++, SQL, MySQL |
-| Analytics | Excel, Power Query, Power BI, Tableau |
+| Programming & databases | Python, C++, SQL, MySQL |
+| Business analytics | Excel, Power Query, Power BI, Tableau |
 | Enterprise systems | SAP, ERP fundamentals |
-| IT support | Windows, software and device troubleshooting, network basics |
+| IT support | Windows, software and device troubleshooting, network fundamentals |
 
-**Currently learning**
+**Currently developing:** Git and GitHub workflows, HTML/CSS/JavaScript, REST APIs, n8n, Model Context Protocol (MCP) and AI-assisted development.
 
-Git and GitHub workflows, JavaScript, REST APIs, n8n, Model Context Protocol (MCP), AI agents
+## Experience & approach
 
-## Projects
+My background in telecommunications sales and support, device repair and logistics gave me firsthand exposure to business operations and customer-facing technology. I am now applying that experience to automation, reporting and practical software projects.
 
-| Project | Status | Description |
-| --- | --- | --- |
-| FocusCrew | Team project | An Android prototype for group study sessions, built by a team of three. I was product owner and release manager, covering requirements, backlog, testing and documentation. |
-| ERP business simulation | Simulation project | Sales orders, purchasing, inventory, invoicing and financial reporting in SAP |
+I use AI tools to support development, debugging, testing and documentation while learning to understand, verify and improve the work myself.
 
 ## Education
 
-**Bishop's University**, Sherbrooke, Quebec
-
-Business Administration in Information Technology, expected summer 2027
+**Bishop's University** · Sherbrooke, Quebec  
+Business Administration in Information Technology (BAIT) · Expected summer 2027
 
 ## Languages
 
-English (full professional), Arabic (native or bilingual), Tigrinya (native or bilingual), Amharic (professional working)
+English (full professional) · Arabic (native or bilingual) · Tigrinya (native or bilingual) · Amharic (professional working)
 
-## Contact
+## Connect
 
-I am interested in internships and collaborations in business technology, automation and analytics.
+Open to internships and collaborations in business technology, automation, analytics and IT.
 
 [LinkedIn](https://www.linkedin.com/in/akrem-ahmed-a184572a4/)
