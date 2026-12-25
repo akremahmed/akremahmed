@@ -38,13 +38,11 @@ Hands-on SAP ERP simulation covering sales orders, purchasing, inventory, custom
 | Enterprise systems | SAP, ERP fundamentals |
 | IT support | Windows, software and device troubleshooting, network fundamentals |
 
-**Currently developing:** Git and GitHub workflows, HTML/CSS/JavaScript, REST APIs, n8n, Model Context Protocol (MCP) and AI-assisted development.
+**Currently developing:** Git and GitHub workflows, HTML/CSS/JavaScript, REST APIs, n8n, Model Context Protocol (MCP).
 
 ## Experience & approach
 
 My background in telecommunications sales and support, device repair and logistics gave me firsthand exposure to business operations and customer-facing technology. I am now applying that experience to automation, reporting and practical software projects.
-
-I use AI tools to support development, debugging, testing and documentation while learning to understand, verify and improve the work myself.
 
 ## Education
 
